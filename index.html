@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KK Sales Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator-card">
+    <section class="hero">
+      <p class="eyebrow">Krispy Kreme Taiwan</p>
+      <h1>KK Sales Calculator</h1>
+      <p class="description">Enter sales figures below to calculate PSD achievement, gap, SSG, and LTO mix.</p>
+    </section>
+
+    <form id="sales-form" class="input-grid">
+      <label>
+        PSD Target
+        <input type="number" id="psd-target" step="0.01" min="0" placeholder="e.g. 100" required>
+      </label>
+
+      <label>
+        PSD Actual
+        <input type="number" id="psd-actual" step="0.01" min="0" placeholder="e.g. 87" required>
+      </label>
+
+      <label>
+        Sales TY
+        <input type="number" id="sales-ty" step="0.01" min="0" placeholder="e.g. 125000" required>
+      </label>
+
+      <label>
+        Sales LY
+        <input type="number" id="sales-ly" step="0.01" min="0" placeholder="e.g. 118000" required>
+      </label>
+
+      <label>
+        LTO Sales
+        <input type="number" id="lto-sales" step="0.01" min="0" placeholder="e.g. 25000" required>
+      </label>
+
+      <label>
+        Total Sales
+        <input type="number" id="total-sales" step="0.01" min="0" placeholder="e.g. 125000" required>
+      </label>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <p id="error-message" class="error-message" role="alert"></p>
+
+    <section class="results" aria-live="polite">
+      <div class="result-item">
+        <span>PSD Achievement</span>
+        <strong id="psd-achievement">--</strong>
+      </div>
+      <div class="result-item">
+        <span>Gap</span>
+        <strong id="gap">--</strong>
+      </div>
+      <div class="result-item">
+        <span>SSG</span>
+        <strong id="ssg">--</strong>
+      </div>
+      <div class="result-item">
+        <span>LTO Mix</span>
+        <strong id="lto-mix">--</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
